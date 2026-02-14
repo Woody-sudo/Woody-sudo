@@ -1,6 +1,6 @@
 <div align="center">
 
-![Mermaid Studio](https://raw.githubusercontent.com/Woody-sudo/Mermaid-Studio/main/src-tauri/icons/128x128.png)
+[![Mermaid Studio](https://raw.githubusercontent.com/Woody-sudo/Mermaid-Studio/main/src-tauri/icons/128x128.png)](https://mermaidstudio.cc/)
 
 # Mermaid Studio
 
