@@ -1,5 +1,19 @@
 <div align="center">
 
+[![Paired samples from the CRH-CFG evaluation](assets/crh-cfg-head.png)](https://github.com/Woody-sudo/crh-cfg-flow-matching/blob/main/hw4/paper/main.pdf)
+
+# CRH-CFG for Attribute-Conditioned Flow Matching
+
+Constraint-aware, per-sample adaptive classifier-free guidance evaluated at matched generator compute.
+
+[Paper (PDF)](https://github.com/Woody-sudo/crh-cfg-flow-matching/blob/main/hw4/paper/main.pdf) · [Poster (PDF)](https://github.com/Woody-sudo/crh-cfg-flow-matching/blob/main/hw4/poster/crh_cfg_poster.pdf) · [Code / repository](https://github.com/Woody-sudo/crh-cfg-flow-matching)
+
+</div>
+
+---
+
+<div align="center">
+
 [![Mermaid Studio](https://raw.githubusercontent.com/Woody-sudo/Mermaid-Studio/main/src-tauri/icons/128x128.png)](https://mermaidstudio.cc/)
 
 # Mermaid Studio
