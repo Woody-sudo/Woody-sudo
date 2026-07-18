@@ -4,6 +4,8 @@
 
 # CRH-CFG for Attribute-Conditioned Flow Matching
 
+[![CRH-CFG method overview](assets/crh-cfg-method-overview.png)](https://github.com/Woody-sudo/crh-cfg-flow-matching/blob/main/hw4/paper/main.pdf)
+
 Constraint-aware, per-sample adaptive classifier-free guidance evaluated at matched generator compute.
 
 [Paper (PDF)](https://github.com/Woody-sudo/crh-cfg-flow-matching/blob/main/hw4/paper/main.pdf) · [Poster (PDF)](https://github.com/Woody-sudo/crh-cfg-flow-matching/blob/main/hw4/poster/crh_cfg_poster.pdf) · [Code / repository](https://github.com/Woody-sudo/crh-cfg-flow-matching)
